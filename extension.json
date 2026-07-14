@@ -1,0 +1,8 @@
+{
+  "name": "wrightcapbot-qm_v2",
+  "version": "1.0.0",
+  "description": "Qualit\u00c3\u00a4tsmanagement v2 \u00e2\u20ac\u201d Prozess-QS",
+  "type": "extension",
+  "min_version": "1.0.0",
+  "repository": "https://github.com/jarvix-code/wrightcapbot-qm_v2"
+}
